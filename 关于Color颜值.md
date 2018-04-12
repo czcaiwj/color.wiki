@@ -16,9 +16,13 @@ Color是一个基于色轮配色原理的小程序。通过这一小程序，可
 四、Web颜色，列举了Web标准规范中HTML和CSS定义的标准色和安全色。
 
 扫码体验
+
+
 ![小程序码](http://imcoding.org/Public/resource/img/color/appcode.jpg)
 
 小程序截图
+
+
 ![Color颜值](http://imcoding.org/Public/resource/img/color/color1.png)
 ![配色广场](http://imcoding.org/Public/resource/img/color/color2.png)
 ![中国传统色彩](http://imcoding.org/Public/resource/img/color/color3.png)
