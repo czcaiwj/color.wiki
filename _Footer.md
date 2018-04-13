@@ -1,1 +1,0 @@
-<img src="https://imcoding.org/Public/resource/img/zan_code-xs.jpg" />
